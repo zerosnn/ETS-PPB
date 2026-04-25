@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Catetin</string>
+
+    <string name="screen_title_todo">Daftar Tugas</string>
+    <string name="sort_by_deadline">(urut tenggat)</string>
+    <string name="sort_by_status">(urut status)</string>
+    <string name="sort_deadline_desc">Urutkan berdasarkan tenggat</string>
+    <string name="sort_status_desc">Urutkan berdasarkan status</string>
+    <string name="add_task_desc">Tambah tugas</string>
+    <string name="button_add_task">Tugas Baru</string>
+    <string name="empty_state_title">Belum ada tugas</string>
+    <string name="empty_state_message">Yuk, tambah tugas pertamamu lewat tombol +</string>
+    <string name="empty_state_desc">Ikon tugas kosong</string>
+
+    <string name="deadline_desc">Batas waktu</string>
+    <string name="delete_desc">Hapus</string>
+    <string name="overdue_indicator"> (terlambat)</string>
+
+    <string name="dialog_title_create">Buat Tugas Baru</string>
+    <string name="dialog_title_edit">Ubah Tugas</string>
+    <string name="task_title_label">Judul Tugas*</string>
+    <string name="task_description_label">Catatan (opsional)</string>
+    <string name="dialog_subtitle">Isi detail tugas biar rapi dan gampang diingat, ya.</string>
+    <string name="select_date_desc">Pilih tanggal</string>
+    <string name="select_time_desc">Pilih waktu</string>
+    <string name="button_cancel">Batal</string>
+    <string name="button_create">Buat</string>
+    <string name="button_save">Simpan</string>
+
+    <string name="dialog_confirm_delete_title">Konfirmasi Hapus</string>
+    <string name="dialog_confirm_delete_message">Yakin mau hapus tugas: \"%s\"?</string>
+    <string name="button_yes_delete">Ya, Hapus</string>
+    <string name="status_completed">Selesai</string>
+    <string name="status_in_progress">Lagi Dikerjakan</string>
+    <string name="status_overdue">Terlambat</string>
+
+</resources>
